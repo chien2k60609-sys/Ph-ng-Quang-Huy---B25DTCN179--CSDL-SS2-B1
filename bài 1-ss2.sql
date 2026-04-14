@@ -1,0 +1,9 @@
+CREATE DATABASE mydb;
+USE mydb;
+CREATE TABLE products(
+id INT PRIMARY KEY,
+productName VARCHAR(50),
+price DECIMAL(18,2),
+DESCRIPTION TEXT
+);
+
